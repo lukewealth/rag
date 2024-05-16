@@ -8,7 +8,7 @@
   "private": true,
   "scripts": {
     "ingest:all": "npm run ingest:all --workspace=ingest",
-    "start": "npm run dev --workspace=server"
+    "start": "node init && npm run dev --workspace=server"
   },
   "author": "",
   "license": "Apache-2.0",
@@ -17,6 +17,7 @@
     "ts-node": "^10.9.2"
   },
   "dependencies": {
-    "@langchain/community": "^0.0.56"
+    "@langchain/community": "^0.0.56",
+    "node-fetch": "^3.3.2"
   }
 }

@@ -4,7 +4,7 @@
   "description": "",
   "type": "module",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "ingest:all": "npm run build && ingest all --config build/ingest.config.js --since 1970"
   },
   "keywords": [],
